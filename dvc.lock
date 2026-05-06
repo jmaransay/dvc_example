@@ -30,19 +30,19 @@ stages:
       size: 164683
     - path: src/train.py
       hash: md5
-      md5: 6207f44d0bd938c3aaec73fe496925d5
-      size: 1330
+      md5: c022a52f82c7aebb2788c7dfadc77e92
+      size: 1467
     outs:
     - path: model/model.joblib
       hash: md5
-      md5: 68349005d865f55746c88382e1514f3e
+      md5: 0cdb946d21770ab8873269487a81c76d
       size: 241133
   evaluate:
     cmd: python src/evaluate.py
     deps:
     - path: model/model.joblib
       hash: md5
-      md5: 68349005d865f55746c88382e1514f3e
+      md5: 0cdb946d21770ab8873269487a81c76d
       size: 241133
     - path: src/evaluate.py
       hash: md5
@@ -51,5 +51,5 @@ stages:
     outs:
     - path: metrics/accuracy.json
       hash: md5
-      md5: 481ae38048785f94f24d8f4f8a70670d
+      md5: 4e59a56dd30a981952ae3c73de2de636
       size: 32
